@@ -13,7 +13,7 @@ that a camera flagged as mechanical failures.
 *Minimum effective* is borrowed from minimum effective dose: not the cheapest
 reaction and not the biggest, but the smallest one that still works.
 
-Pure Python, no dependencies, no hardware required to run any of it.
+Pure Python, no dependencies, no hardware required to run any of it. Every result below comes from a simulated library-economics surface; see [Scope](#scope).
 
 ## Quickstart
 
