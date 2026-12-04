@@ -1,5 +1,7 @@
 # plr-minimum-effective
 
+[![ci](https://github.com/di-omics/plr-minimum-effective/actions/workflows/ci.yml/badge.svg)](https://github.com/di-omics/plr-minimum-effective/actions/workflows/ci.yml)
+
 **Sequencing is billed per read, but only unique molecules carry information.** Run
 too many PCR cycles and you pay full price for duplicates. Skimp on input DNA or
 dilute the reagent too far and the library is too thin to call anything. Somewhere
@@ -36,7 +38,7 @@ CV honesty (taught agent): honest 11/16 feasible  vs  naive 3/16 feasible
 
 ## The objective
 
-Three knobs are titratable and each one costs money:
+3 knobs are titratable and each one costs money:
 
     pcr_cycles    a sweet spot: too few, not enough library; too many, PCR duplicates
     input_ng      raises complexity (unique molecules), but spends sample
@@ -61,7 +63,7 @@ budget, and scores how close it got. That is what "plant and recover" means, and
 is why the numbers above are trustworthy as a statement about the *search*, even
 though the surface is synthetic.
 
-Three results fall out, each measured over fixed seeds at a 60-run budget:
+3 results fall out, each measured over fixed seeds at a 60-run budget:
 
 **1. The optimizer earns its keep.** Only ~5% of recipes are feasible, so blind
 space-filling mostly misses. Random recovers a feasible recipe 5 of 16 times; the
@@ -157,7 +159,7 @@ python -m min_effective.bridge
     plate reads-per-dollar optimum   5 cyc, 96 ng   readiness 0.744   not droplet-ready
     droplet value optimum            6 cyc, 197 ng  readiness 0.891   droplet-ready
 
-These are two different recipes, and that is the point. The plate optimum spends the
+These are 2 different recipes, and that is the point. The plate optimum spends the
 least to *just* clear the bar, so it has no margin left to miniaturize: porting it is
 a 3.3x setback. Porting the robust recipe is a 180x gain. So an agent that optimizes
 plate cost alone will systematically walk away from the chemistries that could have
